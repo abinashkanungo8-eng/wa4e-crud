@@ -7,8 +7,7 @@ require_once "util.php";
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Ak - Resume Registry</title>
-</head>
+<title>Abinash Kanungo 3a452edf CRUD</title></head>
 <body>
 
 <h1>Resume Registry</h1>
